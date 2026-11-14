@@ -32,7 +32,7 @@ skill 本体是 `skills/sci-writing/` 目录(`SKILL.md` + `references/` + `sampl
 npx skills add Zenine/SCI-Writingskill -g -y
 ```
 
-用的是开源的 `skills` CLI(skills.sh)。去掉 `-g` 则只装到当前项目;`--copy` 拷贝而不软链接;以后 `npx skills update` 跟新。本机已验证该命令能从本仓库发现 `sci-writing`。
+用的是开源的 `skills` CLI(skills.sh)。去掉 `-g` 则只装到当前项目;`--copy` 拷贝而不软链接;以后 `npx skills update` 跟新。
 
 **curl(无 Node 环境;装到已存在的 `~/.claude` 与 `~/.codex`)**
 
@@ -47,7 +47,7 @@ curl -fsSL https://raw.githubusercontent.com/Zenine/SCI-Writingskill/main/script
 less install.sh && bash install.sh
 ```
 
-脚本参数:`bash install.sh --link` 改为 clone 到 `~/.local/share/sci-writing` 并软链接,以后 `git pull` 即更新;`TARGET=claude` 或 `TARGET=codex` 只装其一;`DEST=<目录>` 自定义位置;`REF=<tag>` 装指定版本。脚本只做下载、拷贝或软链接,不改任何配置文件,本机已在临时目录实测拷贝与软链接两种模式。
+脚本参数:`bash install.sh --link` 改为 clone 到 `~/.local/share/sci-writing` 并软链接,以后 `git pull` 即更新;`TARGET=claude` 或 `TARGET=codex` 只装其一;`DEST=<目录>` 自定义位置;`REF=<tag>` 装指定版本。脚本只做下载、拷贝或软链接,不改任何配置文件。
 
 **Claude Code 插件(marketplace)**
 
@@ -55,7 +55,7 @@ less install.sh && bash install.sh
 claude plugin marketplace add Zenine/SCI-Writingskill && claude plugin install sci-writing@sci-writingskill
 ```
 
-以后 `claude plugin marketplace update sci-writingskill` 跟新。本机已验证 `marketplace add` 能识别该仓库。
+以后 `claude plugin marketplace update sci-writingskill` 跟新。
 
 **直接对 agent 说一句**
 
